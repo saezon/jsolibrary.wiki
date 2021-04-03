@@ -1,3 +1,4 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 # Delegates
 
 This is a single header library for an **event system** or **delegates** taking inspiration in *Epic's Unreal Engine 4* delegate system. 
