@@ -15,7 +15,7 @@ You can just import it to your project and use with without dependencies, define
 DECLARE_DELEGATE_NO_PARAM(FNoParamDelegate);
 DECLARE_DELEGATE_ONE_PARAM(FOneParamDelegate, TYPE);
 DECLARE_DELEGATE_TWO_PARAM(FTwoParamDelegate, TYPE1, TYPE2);
-DECLARE_DELEGATE_THREE_PARAM(FTwoParamDelegate, TYPE1, TYPE2, TYPE3);
+DECLARE_DELEGATE_THREE_PARAM(FThreeParamDelegate, TYPE1, TYPE2, TYPE3);
 ```
 > Right now events up to 3 parameters are supported, the number will be increasing over time, so stay tuned!
 ### 3. Instantiate a delegate
