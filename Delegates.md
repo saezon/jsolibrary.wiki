@@ -58,13 +58,17 @@ Callback: 0
 ```c++
 delegate.removeAll();
 ```
-> Specific remove will be added in the future
+*2. Remove a specific listener binding from delegate*
+```c++
+delegate.removeListener<&Callback>();
+delegate.removeListener<Foo, &Foo::callback>(&foo);
+```
 
 ## Planned features or improvements
-* Add events with more parameters
-* Add remove binding option for an specific listener instead of having to delete them all
-* Add remove binding of all listeners of a given instance
-* Improve the performance of the events by getting rid of the vector holding all the listeners
+- [ ] Add events with more parameters
+- [x] Add remove binding option for an specific listener instead of having to delete them all
+- [x] Add remove binding of all listeners of a given instance
+- [ ] Improve the performance of the events by getting rid of the vector holding all the listeners
 
 ### Bibliography
 * [GameProgrammingPatterns](https://gameprogrammingpatterns.com/)
